@@ -124,7 +124,7 @@ export function BallIcon(props: BallIconProps): JSX.Element;
 
 /** Square chamfered button holding a single icon. Always needs `label` for screen readers. */
 export interface IconButtonProps extends React.HTMLAttributes<HTMLButtonElement> {
-  variant?: "primary" | "accent" | "pink" | "secondary" | "ghost";
+  variant?: "primary" | "accent" | "pink" | "secondary" | "ghost" | "danger";
   size?: "sm" | "md" | "lg";
   disabled?: boolean;
   /** accessible name, also used as the tooltip */
@@ -165,7 +165,7 @@ export function ThemeToggle(props: ThemeToggleProps): JSX.Element;
 export interface AlertProps extends React.HTMLAttributes<HTMLDivElement> {
   /** aria-label of the close button (default "Schließen"); pass the translated word. */
   closeLabel?: string;
-  tone?: "info" | "success" | "warn" | "danger" | "safe";
+  tone?: "info" | "success" | "warn" | "danger" | "safe" | "pink";
   title?: string;
   onClose?: () => void;
   children?: React.ReactNode;

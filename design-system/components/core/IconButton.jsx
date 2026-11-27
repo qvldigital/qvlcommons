@@ -39,6 +39,8 @@ export function IconButton({variant="ghost",size="md",disabled=false,label,child
   if(variant==="primary") skin={background:hover&&!disabled?"var(--button-primary-bg-hover)":"var(--button-primary-bg)",color:"var(--button-primary-fg)"};
   else if(variant==="pink") skin={background:hover&&!disabled?"var(--button-pink-bg-hover)":"var(--button-pink-bg)",color:"var(--button-pink-fg)"};
   else if(variant==="accent") skin={background:hover&&!disabled?"var(--button-accent-bg-hover)":"var(--button-accent-bg)",color:"var(--button-accent-fg)"};
+  // Danger: a bare icon in the error colour (remove, withdraw); on hover the soft orange ground with the warning ink.
+  else if(variant==="danger") skin={background:hover&&!disabled?"var(--surface-accent-soft)":"transparent",color:disabled?"var(--button-disabled-fg)":hover?"var(--status-warn-fg)":"var(--text-danger)"};
   else skin={background:hover&&!disabled?"var(--surface-brand-soft)":"var(--qvl-ghost-bg,transparent)",color:hover&&!disabled?"var(--text-on-soft)":"var(--qvl-ghost-fg,var(--button-ghost-fg))"};
   return wrap(<button type="button" aria-label={label} title={label} disabled={disabled} onClick={disabled?undefined:onClick}
     {...handlers}

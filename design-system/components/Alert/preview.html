@@ -1,4 +1,4 @@
-<!-- @dsCard group="Feedback" height=330 subtitle="Safe-Space, info, warn and danger notices" -->
+<!-- @dsCard group="Feedback" height=430 subtitle="Safe-Space, info, warn, pink and danger notices" -->
 <!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Alert</title>
 <style>body{margin:0;padding:16px}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.col{display:flex;flex-direction:column;gap:12px}</style>
 </head><body><div id="root"></div>
@@ -21,6 +21,9 @@
       tone: "warn",
       title: "Ergebnis fehlt"
     }, "Ein Spielbericht ist noch offen."), React.createElement(Alert, {
+      tone: "pink",
+      title: "Meldephase läuft"
+    }, "Melde deine Spieler*innen bis zum 31. Dezember."), React.createElement(Alert, {
       tone: "danger",
       title: "Spiel abgesagt",
       onClose: () => {}

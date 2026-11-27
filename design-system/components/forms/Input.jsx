@@ -27,7 +27,7 @@ export function Input({label,hint,error,required,multiline=false,rows=4,id,style
   // aria-describedby only when Field renders the message (label present); aria-required keeps native validation out of it.
   const a11y={"aria-invalid":error?true:undefined,"aria-describedby":label&&(error||hint)?msgId:undefined,"aria-required":required?true:undefined};
   // Focus: the double ring comes from the unclipped .qvl-focus-field wrapper (bundle.css), as on Button and Tabs.
-  const edge=error?"var(--border-accent)":"var(--border-default)";
+  const edge=error?"var(--border-danger)":"var(--border-default)";
   const shell={background:edge,padding:error?3:2,...chamfer(8,4),
     transition:"background var(--duration-fast) var(--ease-standard)"};
   const field={width:"100%",border:"none",outline:"none",background:"var(--surface-card)",

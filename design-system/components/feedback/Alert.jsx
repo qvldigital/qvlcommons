@@ -12,7 +12,9 @@ const TONES={
   success:{bg:"var(--status-success-bg)",fg:"var(--status-success-fg)",edge:"var(--border-default)",icon:"circle-check"},
   warn:{bg:"var(--status-warn-bg)",fg:"var(--status-warn-fg)",edge:"var(--border-accent)",icon:"triangle-alert"},
   danger:{bg:"var(--status-danger-bg)",fg:"var(--status-danger-fg)",edge:"var(--border-accent)",icon:"octagon-alert"},
-  safe:{bg:"var(--surface-card)",fg:"var(--text-heading)",edge:"var(--border-highlight)",icon:"shield-check"}
+  safe:{bg:"var(--surface-card)",fg:"var(--text-heading)",edge:"var(--border-highlight)",icon:"shield-check"},
+  // Pink: a time-bound league notice (registration open, deadline running), next to the pink button.
+  pink:{bg:"var(--surface-accent2-soft)",fg:"var(--text-body-color)",edge:"var(--border-accent-2)",icon:"megaphone"}
 };
 
 export function Alert({tone="info",title,children,onClose,closeLabel="Schließen",style,...rest}){

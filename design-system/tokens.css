@@ -60,6 +60,7 @@
   --border-subtle:var(--qvl-grey);
   --border-default:var(--qvl-petrol);
   --border-accent:var(--qvl-orange);
+  --border-danger:var(--qvl-orange-deep);
   --border-accent-2:var(--qvl-pink);
   --border-highlight:var(--qvl-yellow);
   --border-brand-soft:var(--qvl-petrol-mid);
@@ -143,6 +144,7 @@
   --border-subtle:var(--qvl-night-line);
   --border-default:var(--qvl-petrol-mid);
   --border-accent:var(--qvl-orange);
+  --border-danger:var(--qvl-orange-mid);
   --border-accent-2:var(--qvl-pink);
   --border-highlight:var(--qvl-yellow);
   --border-brand-soft:var(--qvl-petrol-mid);

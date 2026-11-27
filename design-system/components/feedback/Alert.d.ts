@@ -7,7 +7,7 @@ import * as React from "react";
 export interface AlertProps extends React.HTMLAttributes<HTMLDivElement> {
   /** aria-label of the close button (default "Schließen"); pass the translated word. */
   closeLabel?: string;
-  tone?: "info" | "success" | "warn" | "danger" | "safe";
+  tone?: "info" | "success" | "warn" | "danger" | "safe" | "pink";
   title?: string;
   onClose?: () => void;
   children?: React.ReactNode;

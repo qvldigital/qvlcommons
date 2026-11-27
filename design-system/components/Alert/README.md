@@ -5,3 +5,5 @@
 ```
 
 Only `danger` uses an orange fill with white text — keep the copy short and large.
+
+`tone="pink"` is a time-bound league notice (registration open, deadline running), soft pink with a pink edge; pair it with a `Button variant="pink"` as its action.
