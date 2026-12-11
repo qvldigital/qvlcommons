@@ -1,0 +1,31 @@
+"use client";
+// Shared UI components for the QVL apps (Manager, Planner, Referee). Needs React 18+, the token files and tokens/utilities.css from @qvl/commons.
+// Apps: add "@qvl/commons" to transpilePackages (Next.js) so the .jsx sources are compiled.
+export * from "./core/Badge.jsx";
+export * from "./core/Button.jsx";
+export * from "./core/Card.jsx";
+export * from "./core/Icon.jsx";
+export * from "./core/IconButton.jsx";
+export * from "./core/Logo.jsx";
+export * from "./core/Tag.jsx";
+export * from "./core/ThemeToggle.jsx";
+export * from "./forms/Checkbox.jsx";
+export * from "./forms/Input.jsx";
+export * from "./forms/Radio.jsx";
+export * from "./forms/Select.jsx";
+export * from "./forms/Switch.jsx";
+export * from "./feedback/Alert.jsx";
+export * from "./feedback/Dialog.jsx";
+export * from "./feedback/EmptyState.jsx";
+export * from "./feedback/Toast.jsx";
+export * from "./feedback/Tooltip.jsx";
+export * from "./navigation/BottomNav.jsx";
+export * from "./navigation/Breadcrumb.jsx";
+export * from "./navigation/SiteFooter.jsx";
+export * from "./navigation/SiteHeader.jsx";
+export * from "./navigation/Tabs.jsx";
+export * from "./league/LevelBadge.jsx";
+export * from "./league/MatchCard.jsx";
+export * from "./league/PlayerRow.jsx";
+export * from "./league/SetScoreInput.jsx";
+export * from "./league/StandingsTable.jsx";

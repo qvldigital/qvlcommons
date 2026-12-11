@@ -18,9 +18,23 @@
     "design-system/styles.css",
     "design-system/assets",
     "brand-kit",
-    "assets"
+    "assets",
+    "design-system/components/index.js",
+    "design-system/components/index.d.ts",
+    "design-system/components/core/*.jsx",
+    "design-system/components/forms/*.jsx",
+    "design-system/components/feedback/*.jsx",
+    "design-system/components/navigation/*.jsx",
+    "design-system/components/league/*.jsx"
   ],
   "devDependencies": {
     "@babel/standalone": "7.26.4"
+  },
+  "exports": {
+    "./ui": {
+      "types": "./design-system/components/index.d.ts",
+      "default": "./design-system/components/index.js"
+    },
+    "./*": "./*"
   }
 }
