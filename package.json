@@ -1,13 +1,14 @@
 {
   "name": "@qvl/commons",
-  "version": "2.5.2",
+  "version": "2.6.0",
   "description": "Gemeinsame Basis der Queer-League-Tools (Manager, Planner, Referee): Design System, Design-Tokens und Marken-Assets.",
   "license": "UNLICENSED",
   "private": true,
   "scripts": {
     "check:design": "node scripts/check-design.mjs",
     "check:i18n": "node scripts/check-i18n.mjs",
-    "bundle": "node scripts/rebundle.mjs"
+    "bundle": "node scripts/rebundle.mjs",
+    "check:nowrap": "node scripts/check-nowrap.mjs"
   },
   "files": [
     "LICENSE",
@@ -18,9 +19,24 @@
     "design-system/styles.css",
     "design-system/assets",
     "design-system/brand-kit",
-    "assets"
+    "assets",
+    "design-system/components/index.js",
+    "scripts/check-nowrap.mjs",
+    "design-system/components/index.d.ts",
+    "design-system/components/core/*.jsx",
+    "design-system/components/forms/*.jsx",
+    "design-system/components/feedback/*.jsx",
+    "design-system/components/navigation/*.jsx",
+    "design-system/components/league/*.jsx"
   ],
   "devDependencies": {
     "@babel/standalone": "7.26.4"
+  },
+  "exports": {
+    "./ui": {
+      "types": "./design-system/components/index.d.ts",
+      "default": "./design-system/components/index.js"
+    },
+    "./*": "./*"
   }
 }
