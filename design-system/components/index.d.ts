@@ -416,3 +416,23 @@ export interface TabsProps extends React.HTMLAttributes<HTMLDivElement> {
   panelPrefix?: string;
 }
 export function Tabs(props: TabsProps): JSX.Element;
+
+/** Loading placeholder bars (pulse, no shimmer; static with reduced motion). Last line is shorter when lines > 1. */
+export interface SkeletonProps extends React.HTMLAttributes<HTMLSpanElement> {
+  lines?: number;
+  width?: string | number;
+  height?: string | number;
+}
+export function Skeleton(props: SkeletonProps): JSX.Element;
+
+/** Body for error and not-found pages (404, 500, no access). Texts via props, so every language fits; buttons wrap. */
+export interface ErrorStateProps extends React.HTMLAttributes<HTMLDivElement> {
+  /** Small label above the title, e.g. "404". */
+  code?: string;
+  title: string;
+  description?: string;
+  /** Main action, e.g. "Zur Startseite" or "Nochmal versuchen". */
+  action?: React.ReactNode;
+  secondaryAction?: React.ReactNode;
+}
+export function ErrorState(props: ErrorStateProps): JSX.Element;

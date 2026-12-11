@@ -38,3 +38,15 @@
 .qvl-stagger>:nth-child(5){animation-delay:calc(var(--stagger)*4)}
 .qvl-stagger>:nth-child(6){animation-delay:calc(var(--stagger)*5)}
 .qvl-stagger>:nth-child(n+7){animation:none}
+/* Skeleton (loading placeholder): calm pulse, no shimmer gradient. Static with reduced motion. */
+@keyframes qvl-pulse{50%{opacity:.55}}
+.qvl-skeleton{background:var(--border-subtle);animation:qvl-pulse 1.6s var(--ease-out) infinite}
+@media (prefers-reduced-motion:reduce){.qvl-skeleton{animation:none}}
+/* Wide tables on small screens: class="qvl-stack-table" on <table>, data-label="Spalte" on every <td>. Below 40rem each row becomes a block, the label sits above the value. */
+@media (max-width:40rem){
+  .qvl-stack-table,.qvl-stack-table tbody,.qvl-stack-table tr,.qvl-stack-table td{display:block;width:100%}
+  .qvl-stack-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .qvl-stack-table tr{padding:var(--space-3) 0;border-bottom:1px solid var(--border-subtle)}
+  .qvl-stack-table td{padding:var(--space-1) 0;border:0;overflow-wrap:anywhere}
+  .qvl-stack-table td[data-label]::before{content:attr(data-label);display:block;color:var(--text-muted);font-size:var(--text-small)}
+}

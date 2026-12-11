@@ -27,7 +27,8 @@ Die Quelle ist dieses Repository. Das Artefakt „Queer League Design System“ 
 
 ## Nutzung
 
-- **In den Apps:** Manager und Planner übernehmen Tokens und Fonts heute als Kopie (`globals.css`, `src/app/fonts`); die App-Logos liegen unter `design-system/assets/apps`. Später als Git-Abhängigkeit auf ein festes Tag, z. B. `"@qvl/commons": "github:qvldigital/qvlcommons#v2.5.1"`. Vercel baut nur aus dem jeweiligen App-Repo, ein relativer Pfad wie `../qvlcommons` funktioniert dort nicht.
+- **In den Apps:** als Git-Abhängigkeit auf ein festes Tag, z. B. `"@qvl/commons": "github:qvldigital/qvlcommons#v2.6.0"` (das Repo ist öffentlich). Tokens einzeln aus `design-system/tokens/*.css` importieren (`utilities.css` für Fokusring, Fasen-Klassen, Motion, Skeleton, `qvl-stack-table`), Schriften und Logos kommen aus `assets/fonts` und `design-system/assets/apps`. Gemeinsame Komponenten: `import { Button, Skeleton, ErrorState } from "@qvl/commons/ui"` (Barrel `design-system/components/index.js`, `"use client"`); in Next.js `transpilePackages: ["@qvl/commons"]` setzen, damit die `.jsx`-Quellen kompiliert werden. Vercel baut nur aus dem jeweiligen App-Repo, ein relativer Pfad wie `../qvlcommons` funktioniert dort nicht.
+- **Lint für Apps:** `node node_modules/@qvl/commons/scripts/check-nowrap.mjs src` meldet `whitespace-nowrap`, `truncate` und `white-space: nowrap` (Markenregel 2); erlaubte Ausnahmen (Zahlen, Codes) mit dem Kommentar `qvl-nowrap-ok` in der Zeile.
 - **Für Claude Code:** `~/.claude/skills/queer-league-design-system` ist ein Symlink auf `design-system/`. Jede neue Version hier ist damit sofort in allen Projekten als Skill verfügbar.
 - Die Apps ziehen eine neue Version erst bewusst nach, getestet über ihre Staging-Umgebung.
 
@@ -56,6 +57,7 @@ _Freigabe: Die Verläufe, die erweiterte Gelb-Regel und die abgeleiteten Pink-T�
 | `design-system/README.md` | Brand Book mit allen Regeln (Einstieg) |
 | `CLAUDE.md` | Gemeinsame Regeln für alle QVL-Apps, von Manager und Planner eingebunden |
 | `design-system/components/<Name>/README.md` | Nutzung der einzelnen Komponenten |
+| `design-system/components/index.js` | Barrel für `@qvl/commons/ui`; neue Komponenten (`Skeleton`, `ErrorState`) stehen noch nicht in den Vorschau-Bundles |
 | `design-system/assets/<Gruppe>/README.md` | Logos, Ball-Icons, Hintergründe, Muster |
 
 ## Regeln in Kürze
