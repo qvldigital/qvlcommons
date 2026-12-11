@@ -25,6 +25,11 @@ Queer Volleyball League e.V., extern immer „Queer League“. Manager und Plann
 - Vorrang: diese Regeln > impeccable > ui-ux-pro-max > design-taste-frontend.
 - Widerspricht ein Skill der CI, als Frage an die CI notieren statt still zu entscheiden. Marke entscheidet Sebi bzw. der Vorstand.
 
+## Graphify (lokaler Code-Wissensgraph)
+- Läuft nur auf Sebis Mac (`/graphify`), Ausgabe in `graphify-out/` ist gitignored. Cloud-Threads sehen ihn nicht und müssen ihn nicht pflegen.
+- Lokale Sessions: Existiert `graphify-out/GRAPH_REPORT.md`, zuerst lesen (Überblick, zentrale Knoten, Zusammenhänge) und erst dann gezielt im Code suchen. Der Graph ist ein Stand zum Zeitpunkt des Baus: im Zweifel gilt der Code.
+- Nach größeren lokalen Änderungen den Graphen mit `/graphify . --update` nachziehen; ein Hook oder CI dafür ist nicht eingerichtet.
+
 ## QVL To-Do-Liste
 Source of Truth für offene Punkte: https://claude.ai/artifact/QQ4TjdruSP4SC6SPSqPcBP (Collections `items`, `questions`).
 
