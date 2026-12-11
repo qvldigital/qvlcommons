@@ -1,12 +1,12 @@
 """Rendert alle Illustrations-SVGs zu PNG (1200 px, transparent), baut overview.png
-und spiegelt alles nach brand-kit/illustrations/. Optional: Namen als Argumente."""
+und spiegelt alles nach design-system/brand-kit/illustrations/. Optional: Namen als Argumente."""
 import asyncio, json, os, shutil, sys
 from playwright.async_api import async_playwright
 from PIL import Image, ImageDraw
 
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 d = os.path.join(root, 'design-system', 'assets', 'illustrations')
-kit = os.path.join(root, 'brand-kit', 'illustrations')
+kit = os.path.join(root, 'design-system', 'brand-kit', 'illustrations')
 idx = json.load(open(os.path.join(d, 'index.json')))
 only = sys.argv[1:]
 

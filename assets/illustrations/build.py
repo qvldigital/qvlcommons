@@ -4,7 +4,7 @@ Stil: flache CI-Farben, Petrol-Kontur 6 px, harter Petrol-Block-Schatten (+12/+1
 45°-Fasen oben rechts / unten links, Akzente in Gelb, Orange, Pink.
 Text wird mit fontTools aus Bebas Neue in Pfade umgewandelt (SVG ohne Schrift).
 Ausgabe: design-system/assets/illustrations/qvl-illu-<name>.svg (+ index.json).
-Danach PNGs und Übersicht mit render.py erzeugen; brand-kit/illustrations/ ist eine Kopie.
+Danach PNGs und Übersicht mit render.py erzeugen; design-system/brand-kit/illustrations/ ist eine Kopie.
 
   python3 assets/illustrations/build.py && python3 assets/illustrations/render.py
 Braucht: pip install fonttools brotli playwright pillow

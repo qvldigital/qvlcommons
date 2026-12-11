@@ -17,7 +17,7 @@
     "design-system/tokens",
     "design-system/styles.css",
     "design-system/assets",
-    "brand-kit",
+    "design-system/brand-kit",
     "assets"
   ],
   "devDependencies": {

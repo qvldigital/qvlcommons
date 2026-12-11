@@ -9,6 +9,6 @@ Read `README.md` in this folder first (the brand book with all rules), then `../
 - Values: `tokens.json` is the source of all values; `tokens.css` is compiled from it; the split files live in `tokens/` (incl. `dark.css`, `gradients.css`).
 - Components: `components/<Name>/` (README, `.d.ts`, `preview.html`), all props in `components/index.d.ts`, runtime in `components/bundle.js` + `bundle.css`.
 - Assets: `assets/<group>/` with a README per group; font files (Bebas Neue, Oswald, latin + latin-ext, SIL OFL) in `../assets/fonts/`.
-- Brand kit for other tools (Figma, Penpot, Canva, Adobe, GIMP): `../brand-kit/`.
+- Brand kit for other tools (Figma, Penpot, Canva, Adobe, GIMP): `brand-kit/`.
 
 If creating visual artifacts (mocks, prototypes), copy assets out and build static HTML. If working on production code, read the rules here and apply them through the app's own tokens.

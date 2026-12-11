@@ -13,7 +13,7 @@ The QVL illustrations: free-standing spot graphics for slides, mails, social pos
 
 - `qvl-illu-<name>.svg` is the master; `qvl-illu-<name>.png` is 1200 × 1200 px with a transparent background.
 - `index.json` lists every motif with its group and German label.
-- `brand-kit/illustrations/` holds the same files for Canva and other apps.
+- `design-system/brand-kit/illustrations/` holds the same files for Canva and other apps.
 - Illustrations are spot graphics, not UI icons. In Manager, Planner and Referee, UI glyphs stay Lucide through `Icon`.
 
 ## Adding or changing a motif
@@ -25,7 +25,7 @@ pip install fonttools brotli playwright pillow
 python3 assets/illustrations/build.py && python3 assets/illustrations/render.py
 ```
 
-`render.py` writes the PNGs and `overview.png` and copies everything to `brand-kit/illustrations/`. Look at the result before committing.
+`render.py` writes the PNGs and `overview.png` and copies everything to `design-system/brand-kit/illustrations/`. Look at the result before committing.
 
 ## Motifs
 
