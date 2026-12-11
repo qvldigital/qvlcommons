@@ -17,3 +17,6 @@ skills-lock.json
 DESIGN.md
 PRODUCT.md
 content/
+
+# Local knowledge graph (graphify)
+graphify-out/

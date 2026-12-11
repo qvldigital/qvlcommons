@@ -19,7 +19,7 @@ Die Referee-Software (`qvlreferee`) folgt später und nutzt dieselbe Basis.
 | Pfad | Was |
 | --- | --- |
 | `design-system/` | Das Queer League Design System: `README.md` (Brand Book), `tokens.json` als Quelle aller Werte (hell + Nacht), `tokens.css` daraus kompiliert, Einzeldateien in `tokens/` (inkl. `dark.css`, `gradients.css`), Komponenten unter `components/<Name>/`, Guidelines, UI-Kits, Vorlagen. |
-| `brand-kit/` | Export für andere Werkzeuge (Figma, Penpot, Canva, Adobe, GIMP): DTCG- und Tokens-Studio-JSON, Paletten, Logos, Bildmaterial, `QVL Brand Kit.html`, `brand-kit-import.pdf` (Vorlage für den Canva Brand Kit Builder). |
+| `design-system/brand-kit/` | Export für andere Werkzeuge (Figma, Penpot, Canva, Adobe, GIMP): DTCG- und Tokens-Studio-JSON, Paletten, Logos, Bildmaterial, `QVL Brand Kit.html`, `brand-kit-import.pdf` (Vorlage für den Canva Brand Kit Builder). |
 | `assets/` | Original-Markendateien (Logos, Hintergründe, CI-Farbpalette als PDF) und `assets/fonts/`: Bebas Neue und Oswald als woff2 (latin + latin-ext, Fontsource 5.3.0, SIL OFL 1.1). |
 | `CLAUDE.md` | Gemeinsame Regeln für alle QVL-Apps (Marke, Design-Skills, READMEs, To-Do-Liste); Manager und Planner binden sie per `@../qvlcommons/CLAUDE.md` ein. |
 
@@ -36,9 +36,9 @@ Die Quelle ist dieses Repository. Das Artefakt „Queer League Design System“ 
 
 _Freigabe: Die Verläufe, die erweiterte Gelb-Regel und die abgeleiteten Pink-Töne sind am 13.10.2026 von der QVL-CI freigegeben._
 
-1. **Werte** in `design-system/tokens.json` ändern (Quelle aller Werte). Daraus abgeleitet und von Hand nachzuziehen: `design-system/tokens.css`, `design-system/tokens/*.css`, die Token-Exporte in `brand-kit/tokens/`.
+1. **Werte** in `design-system/tokens.json` ändern (Quelle aller Werte). Daraus abgeleitet und von Hand nachzuziehen: `design-system/tokens.css`, `design-system/tokens/*.css`, die Token-Exporte in `design-system/brand-kit/tokens/`.
 2. **Komponenten** unter `design-system/components/<Kategorie>/*.jsx` ändern. Jede Änderung steht zusätzlich in beiden Bundles (`design-system/_ds_bundle.js` und `design-system/components/bundle.js`), auch Änderungen an den UI-Kits. Das erledigt `npm run bundle` (einmalig `npm install`): Es baut jede Quelle neu, deren Prüfsumme (SHA-256, die ersten 12 Zeichen, in der Kopfzeile beider Bundles) nicht mehr passt, und trägt die neue Prüfsumme ein; `npm run bundle -- --check` meldet nur.
-3. **Brand Kit:** `brand-kit/` und `design-system/brand-kit/` bleiben identisch (das PDF liegt nur im Root).
+3. **Brand Kit:** liegt nur noch unter `design-system/brand-kit/` (seit 11.12.2026, die Root-Kopie ist entfernt); Token-Exporte und Illustrationen dort nachziehen.
 4. **Prüfen:** im Browser Hell und Nacht, 390 und 1440 px, Kontrast messen. Dazu zwei Messgeräte (Node 22+, Chrome oder Edge; kein Build-Gate, von Hand und vor jedem Release):
    - `npm run check:design` — der Detektor des `impeccable`-Skills über alle Komponenten-Vorschauen und UI-Kits bei 390 und 1280 px. Regeln, die der CI widersprechen, stehen mit Begründung als Ausnahme in `.impeccable/config.json` (`kicker-above-heading`, weil Eyebrows Teil der CI sind; seit 27.11.2026 außerdem das CI-Netzmuster in `NetPattern` und die gleichmäßigen Abstände in `Badge`, `Alert` und `StandingsTable`, jeweils nur für diese Vorschauen). Was danach noch gemeldet wird, ist ein echter Fund.
    - `npm run check:i18n` — 11-Sprachen-Belastungstest: Alle Texte werden pseudo-lokalisiert (rund 40 % länger, mit Sonderzeichen der Ligasprachen, `scripts/pseudo-l10n.js`), dann misst `inspect.mjs` des `design-taste-frontend`-Skills Überlauf, abgeschnittenen und verdeckten Text, Kontrast und kaputte Bilder. Dessen Stilregeln zählen nicht.
