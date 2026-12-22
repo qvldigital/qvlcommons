@@ -15,6 +15,14 @@
   /* Spektrum — all four accents. LINES ONLY (≤8 px): top-of-page band, progress bar, section rule. Never behind text. */
   --qvl-gradient-spektrum:linear-gradient(90deg,var(--qvl-petrol) 0%,var(--qvl-pink) 36%,var(--qvl-orange) 68%,var(--qvl-yellow) 100%);
   --surface-hero:var(--qvl-gradient-tiefe);
+  /* App heroes (login head, splash): one gradient per app, in the app colour of its logo. Manager = Tiefe (petrol), Planner = orange, Referee = pink.
+     Planner and Referee carry INK text and ink net lines, never white: ink on orange-mid→orange 5.9–8.9:1, ink on pink-mid→pink(90 % + white) 5.0–7.7:1, AA at every stop. Text colour comes with the gradient (--qvl-on-gradient-app-*). */
+  --qvl-gradient-app-manager:var(--qvl-gradient-tiefe);
+  --qvl-gradient-app-planner:linear-gradient(var(--gradient-angle),var(--qvl-orange-mid) 0%,var(--qvl-orange) 100%);
+  --qvl-gradient-app-referee:linear-gradient(var(--gradient-angle),var(--qvl-pink-mid) 0%,color-mix(in srgb,var(--qvl-pink) 90%,#fff) 100%);
+  --qvl-on-gradient-app-manager:var(--qvl-white);
+  --qvl-on-gradient-app-planner:var(--qvl-ink);
+  --qvl-on-gradient-app-referee:var(--qvl-ink);
 }
 [data-theme="dark"]{
   /* Night: Tiefe sinks into the night surface instead of petrol-press. */
