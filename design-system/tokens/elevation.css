@@ -11,6 +11,6 @@
   --drop-block-orange:drop-shadow(6px 6px 0 var(--qvl-orange));
   --drop-block-pink:drop-shadow(6px 6px 0 var(--qvl-pink));
   --drop-block-sm-petrol:drop-shadow(3px 3px 0 var(--qvl-petrol));
-  --overlay-scrim:color-mix(in srgb,var(--qvl-petrol) 82%,#000);
+  --overlay-scrim:var(--qvl-ink);
   --overlay-scrim-alpha:0.88; /* @kind other */
 }
