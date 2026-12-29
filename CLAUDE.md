@@ -19,11 +19,10 @@ Queer Volleyball League e.V., extern immer „Queer League“. Manager und Plann
 - Vor jedem Prod-Release (Apps: PR `staging` → `main`, Commons: Tag `vX.Y.Z`) die `README.md` prüfen und im selben PR nachziehen: Stand und Version, Adressen und Umgebungen, Variablen, Befehle, Doku-Tabelle. Ändert sich die Repo-Tabelle, in allen drei Repos anpassen, je Repo eigener Commit oder PR.
 
 ## Design-Skills
-- impeccable ist Standard für App-Bildschirme, nur audit, critique, harden, polish, clarify, distill, adapt, layout.
-- ui-ux-pro-max nur als Nachschlagewerk (`--domain ux|chart|react`, `--stack nextjs|shadcn|react`), nie `--design-system`, `--persist`, `--tokens`.
-- design-taste-frontend nur für öffentliche Kampagnenseiten; seine Verbote von Verläufen, Haarlinien und Eyebrows gelten hier nicht.
-- Feste Prüflisten im Repo, für Apps und Website: `skills/ux-heuristics`, `skills/refactoring-ui`, `skills/microinteractions` (je `SKILL.md`) und `skills/bewegung.md`. Vor Design-Reviews und neuen Bildschirmen die passende Datei lesen (aus den Apps: `../qvlcommons/skills/…`), Vorrang und Ausnahmen in `skills/README.md`.
-- Vorrang: diese Regeln und das Brand Book > impeccable > Prüflisten in `skills/` > ui-ux-pro-max > design-taste-frontend.
+- Die Markenregeln hier stehen über allen Skills.
+- Danach gleichberechtigt: impeccable, design-taste-frontend, ui-ux-pro-max und unslop schlagen jeweils eigenständig Ideen vor, je Skill kenntlich. Widersprüche werden gemeinsam mit Sebi aufgelöst.
+- ui-ux-pro-max legt nichts an: nie `--design-system --persist`, nie `--tokens`.
+- Verbote eines Skills zu Verläufen, Haarlinien und Eyebrows gelten hier nicht.
 - Widerspricht ein Skill der CI, als Frage an die CI notieren statt still zu entscheiden. Marke entscheidet Sebi bzw. der Vorstand.
 
 ## Graphify (lokaler Code-Wissensgraph)
