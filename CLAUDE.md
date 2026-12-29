@@ -22,7 +22,8 @@ Queer Volleyball League e.V., extern immer „Queer League“. Manager und Plann
 - impeccable ist Standard für App-Bildschirme, nur audit, critique, harden, polish, clarify, distill, adapt, layout.
 - ui-ux-pro-max nur als Nachschlagewerk (`--domain ux|chart|react`, `--stack nextjs|shadcn|react`), nie `--design-system`, `--persist`, `--tokens`.
 - design-taste-frontend nur für öffentliche Kampagnenseiten; seine Verbote von Verläufen, Haarlinien und Eyebrows gelten hier nicht.
-- Vorrang: diese Regeln > impeccable > ui-ux-pro-max > design-taste-frontend.
+- Feste Prüflisten im Repo, für Apps und Website: `skills/ux-heuristics`, `skills/refactoring-ui`, `skills/microinteractions` (je `SKILL.md`) und `skills/bewegung.md`. Vor Design-Reviews und neuen Bildschirmen die passende Datei lesen (aus den Apps: `../qvlcommons/skills/…`), Vorrang und Ausnahmen in `skills/README.md`.
+- Vorrang: diese Regeln und das Brand Book > impeccable > Prüflisten in `skills/` > ui-ux-pro-max > design-taste-frontend.
 - Widerspricht ein Skill der CI, als Frage an die CI notieren statt still zu entscheiden. Marke entscheidet Sebi bzw. der Vorstand.
 
 ## Graphify (lokaler Code-Wissensgraph)

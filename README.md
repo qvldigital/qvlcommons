@@ -21,6 +21,7 @@ Die Referee-Software (`qvlreferee`) folgt später und nutzt dieselbe Basis.
 | `design-system/` | Das Queer League Design System: `README.md` (Brand Book), `tokens.json` als Quelle aller Werte (hell + Nacht), `tokens.css` daraus kompiliert, Einzeldateien in `tokens/` (inkl. `dark.css`, `gradients.css`), Komponenten unter `components/<Name>/`, Guidelines, UI-Kits, Vorlagen. |
 | `design-system/brand-kit/` | Export für andere Werkzeuge (Figma, Penpot, Canva, Adobe, GIMP): DTCG- und Tokens-Studio-JSON, Paletten, Logos, Bildmaterial, `QVL Brand Kit.html`, `brand-kit-import.pdf` (Vorlage für den Canva Brand Kit Builder). |
 | `assets/` | Original-Markendateien (Logos, Hintergründe, CI-Farbpalette als PDF) und `assets/fonts/`: Bebas Neue und Oswald als woff2 (latin + latin-ext, Fontsource 5.3.0, SIL OFL 1.1). |
+| `skills/` | Design-Prüflisten für Apps und Website (UX-Heuristiken, Refactoring UI, Microinteractions, Bewegungskatalog), Vorrang und Herkunft in `skills/README.md`. |
 | `CLAUDE.md` | Gemeinsame Regeln für alle QVL-Apps (Marke, Design-Skills, READMEs, To-Do-Liste); Manager und Planner binden sie per `@../qvlcommons/CLAUDE.md` ein. |
 
 Die Quelle ist dieses Repository. Das Artefakt „Queer League Design System“ in Claude (Typ Design System) ist daraus abgeleitet und dient als Übersicht; es wird nach einem Release aus dem Repo veröffentlicht. **Exporte aus dem Artefakt nie in `design-system/` einspielen:** Sie würden die Änderungen seit dem 18.10.2026 überschreiben (Fokusring, semantische Tokens, Kontraste, Bundles).

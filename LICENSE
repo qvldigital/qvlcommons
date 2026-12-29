@@ -14,6 +14,9 @@ Ausnahme: Inhalte Dritter behalten ihre eigene Lizenz.
 - Schriften: Bebas Neue und Oswald unter der SIL Open Font License 1.1
   (siehe assets/fonts/LICENSE-BebasNeue.txt und assets/fonts/LICENSE-Oswald.txt).
 - Icons: Lucide (Version 0.544.0, ISC-Lizenz), im Icon-Baustein eingebettet.
+- Design-Prüflisten in skills/ux-heuristics, skills/refactoring-ui und
+  skills/microinteractions: wondel.ai, MIT-Lizenz (siehe
+  skills/LICENSE-wondelai.txt).
 
 English
 
@@ -27,3 +30,6 @@ Exception: third-party content keeps its own licence.
 - Fonts: Bebas Neue and Oswald under the SIL Open Font License 1.1
   (see assets/fonts/LICENSE-BebasNeue.txt and assets/fonts/LICENSE-Oswald.txt).
 - Icons: Lucide (version 0.544.0, ISC licence), embedded in the Icon component.
+- Design checklists in skills/ux-heuristics, skills/refactoring-ui and
+  skills/microinteractions: wondel.ai, MIT licence (see
+  skills/LICENSE-wondelai.txt).

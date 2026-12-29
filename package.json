@@ -20,6 +20,7 @@
     "design-system/assets",
     "design-system/brand-kit",
     "assets",
+    "skills",
     "design-system/components/index.js",
     "scripts/check-nowrap.mjs",
     "design-system/components/index.d.ts",
