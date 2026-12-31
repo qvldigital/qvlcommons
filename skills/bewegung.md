@@ -16,6 +16,8 @@ Katalog für Apps und Website. Dauer, Kurven und Regeln stehen im Brand Book (`.
 | Rückmeldung beim Tippen | Apps, Website-Formulare | immer mit Text, nie nur Farbe; Fehler erst nach dem Tippen |
 | Leerzustand erscheint, wenn der letzte Eintrag geht | Apps | `EmptyState` mit `.qvl-enter` |
 | Wechsel Hell und Nacht blendet über | Apps, Website | nur kurzes Überblenden |
+| Pfeil wächst beim Hover, z. B. „Mehr erfahren“ | Website | auch bei Tastaturfokus; Link ist ohne Hover erkennbar |
+| Kurzes Wackeln bei falscher Eingabe | Apps, Website-Formulare | einmal, unter 0,4 s, nur `transform`; Fehlermeldung bleibt stehen, bei reduzierter Bewegung kein Wackeln |
 
 ## Nicht nutzen
 
@@ -30,7 +32,3 @@ Katalog für Apps und Website. Dauer, Kurven und Regeln stehen im Brand Book (`.
 | Überschrift schrumpft ins Menü | lange Titel in 11 Sprachen |
 | Galeriebild wird bei Hover breiter | nur mit Maus |
 | Farbvorhang beim Seitenwechsel | bremst |
-
-## Offen
-
-- Kurzes Wackeln bei falscher Eingabe: wäre eine neue Regel.
