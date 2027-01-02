@@ -63,7 +63,7 @@ _Freigabe: Die Verläufe, die erweiterte Gelb-Regel und die abgeleiteten Pink-T�
 
 ## Regeln in Kürze
 
-- **Safe Space:** nie Hallennamen, Adressen, Karten oder Spielorte öffentlich anzeigen.
+- **Safe Space:** nie Hallennamen, Adressen oder Karten öffentlich anzeigen; die Stadt darf öffentlich sein.
 - **11 Sprachen:** nichts mit fester Breite oder `nowrap` auf übersetzbaren Texten.
 - **Mobile first:** Tap-Ziele mindestens 44 px. Einzige Ausnahme: Datentabellen in Admin-Ansichten mit `density="compact"`, nur bei Maus.
 - **Feste CI:** keine neuen Farbtöne; Texte und Flächen mit semantischen Tokens (`surface-*`, `text-*`, `border-*`).

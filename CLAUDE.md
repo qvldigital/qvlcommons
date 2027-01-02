@@ -7,7 +7,7 @@ Queer Volleyball League e.V., extern immer „Queer League“. Manager und Plann
 - Komponenten: `design-system/components/bundle.js` + `bundle.css` als `window.QueerLeagueDesignSystem_ae47b3`, React 18 vorher laden; Props in `components/index.d.ts`.
 
 ## Markenregeln (nicht verhandelbar)
-1. Safe Space: nie Hallennamen, Adressen, Karten oder Spielorte öffentlich zeigen, auch nicht auf Fotos.
+1. Safe Space: nie Hallennamen, Adressen oder Karten öffentlich zeigen, auch nicht auf Fotos. Die Stadt darf öffentlich sein.
 2. 11 Sprachen: keine feste Breite und kein `nowrap` auf übersetzbarem Text.
 3. Tap-Ziele mindestens 44 px.
 4. Keine neuen Farbtöne, Schriften, Radien oder Schatten; Texte und Flächen mit semantischen Tokens (`surface-*`, `text-*`, `border-*`), nie mit rohen `qvl-*`-Werten.
