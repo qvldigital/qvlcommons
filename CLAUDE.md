@@ -5,6 +5,7 @@ Queer Volleyball League e.V., extern immer „Queer League“. Manager und Plann
 ## Design System
 - Einstieg: `design-system/README.md` (Brand Book). Quelle aller Werte ist `design-system/tokens.json`; `tokens.css` ist daraus kompiliert.
 - Komponenten: `design-system/components/bundle.js` + `bundle.css` als `window.QueerLeagueDesignSystem_ae47b3`, React 18 vorher laden; Props in `components/index.d.ts`.
+- Erklärtexte: Längere kommen hinter `InfoButton` (`@qvl/commons/ui`) und erscheinen erst beim Klick. Sichtbar bleibt, was man zum Ausfüllen braucht (Format, Pflichtfeld), und was eine Aktion absichert (Rollenverlust, Mail an Beteiligte, Safe Space). Der Button sieht klein aus, die Tippfläche bleibt 44 px.
 
 ## Markenregeln (nicht verhandelbar)
 1. Safe Space: nie Hallennamen, Adressen oder Karten öffentlich zeigen, auch nicht auf Fotos. Die Stadt darf öffentlich sein.
