@@ -19,6 +19,7 @@ export * from "./feedback/Alert.jsx";
 export * from "./feedback/Dialog.jsx";
 export * from "./feedback/EmptyState.jsx";
 export * from "./feedback/ErrorState.jsx";
+export * from "./feedback/InfoButton.jsx";
 export * from "./feedback/Toast.jsx";
 export * from "./feedback/Tooltip.jsx";
 export * from "./navigation/BottomNav.jsx";

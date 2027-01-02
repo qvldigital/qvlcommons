@@ -42,6 +42,17 @@
 @keyframes qvl-pulse{50%{opacity:.55}}
 .qvl-skeleton{background:var(--border-subtle);animation:qvl-pulse 1.6s var(--ease-out) infinite}
 @media (prefers-reduced-motion:reduce){.qvl-skeleton{animation:none}}
+/* InfoButton: 44 px tap area around a small glyph; focus ring and hover ground sit on the glyph. The negative margin keeps
+   the button from blowing up the line it sits in. The panel is a popover placed by the component. */
+.qvl-info{display:inline-flex;flex:none;align-items:center;justify-content:center;vertical-align:middle;width:var(--tap-min);height:var(--tap-min);margin:-10px;padding:0;border:0;background:transparent;color:var(--qvl-info-fg,var(--text-heading));cursor:pointer}
+.qvl-info>span{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px}
+.qvl-info:hover>span,.qvl-info[aria-expanded="true"]>span{background:var(--surface-brand-soft);color:var(--text-on-soft)}
+.qvl-info:focus-visible{outline:none;box-shadow:none}
+.qvl-info:focus-visible>span{outline:var(--focus-ring-width) solid var(--focus-ring);outline-offset:var(--focus-ring-inner-width);box-shadow:0 0 0 var(--focus-ring-inner-width) var(--focus-ring-inner)}
+.qvl-info-panel{position:fixed;inset:auto;z-index:50;width:max-content;max-width:min(20rem,calc(100vw - 32px));margin:0;padding:0;border:0;overflow:visible;background:transparent;color:var(--text-body-color);font-family:var(--font-body);font-size:var(--text-small);font-weight:var(--weight-body);font-style:normal;line-height:var(--leading-body);letter-spacing:normal;text-align:left;text-transform:none;white-space:normal;overflow-wrap:break-word}
+.qvl-info-edge{--ch:8px;display:block;padding:2px;background:var(--border-default)}
+.qvl-info-face{--ch:7px;display:block;padding:var(--space-3) var(--space-4);background:var(--surface-raised)}
+.qvl-info-face>span{display:block;max-height:60vh;overflow-y:auto}
 /* Wide tables on small screens: class="qvl-stack-table" on <table>, data-label="Spalte" on every <td>. Below 40rem each row becomes a block, the label sits above the value. */
 @media (max-width:40rem){
   .qvl-stack-table,.qvl-stack-table tbody,.qvl-stack-table tr,.qvl-stack-table td{display:block;width:100%}

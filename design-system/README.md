@@ -54,6 +54,8 @@ Not available to the reader of this repo but referenced for completeness: `queer
 
 **Volleyball metaphors:** welcome, but they must survive a non-technical volunteer and a translation. “Wir spielen dir den Ball zu” ✅. “Deine Fünf-Eins-Formation im Backoffice” ❌.
 
+**Explanations (02.01.2027):** a longer explanation sits behind an `InfoButton` and appears only on click. Stays visible: what people need to fill something in (format, required field) and notes that guard an action (a role is lost, a mail goes out, Safe Space). The button looks small; its tap area stays 44 px.
+
 **Emoji:** not part of the brand. Do not use them in product UI or headlines. (The Genderstern and the `*` in FLINTA\* are typography, not decoration — keep them.)
 
 **Numbers & abbreviations:** league shorthand is used in tables and explained via `Tooltip`: SP (Spiele), S (Siege), N (Niederlagen), SV (Satzverhältnis), PKT (Punkte). Dates in German short form: `Sa 14.11.`, times `14:00`.
@@ -180,7 +182,7 @@ Authored from the brand guidelines (no source component library existed). Groupe
 **brand/** — `NetHero`, `PatternBand`, `NetPattern`
 **forms/** — `Input`, `Select`, `Checkbox`, `Radio`, `RadioGroup`, `Switch`
 **navigation/** — `SiteHeader`, `SiteFooter`, `Tabs`, `Breadcrumb`, `BottomNav`
-**feedback/** — `Alert`, `Toast`, `ToastStack`, `Dialog`, `Tooltip`, `EmptyState`
+**feedback/** — `Alert`, `Toast`, `ToastStack`, `Dialog`, `Tooltip`, `InfoButton`, `EmptyState`
 **league/** — `StandingsTable`, `MatchCard`, `SetScoreInput`, `LevelBadge`, `PlayerRow`
 
 Each group directory holds the `<Name>.jsx` sources; each component has its guide, types and live preview at `components/<Name>/README.md`, `<Name>.d.ts` and `preview.html`.
